@@ -1,0 +1,6 @@
+{
+  "name": "CityPulse AI",
+  "description": "CityPulse AI — Intelligent Civic Issue Detection, Prioritization and Resolution Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
